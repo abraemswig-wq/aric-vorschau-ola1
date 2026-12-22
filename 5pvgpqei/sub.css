@@ -100,3 +100,5 @@ a.who:focus-visible,.sub-main a:focus-visible,.sub-main summary:focus-visible{ou
 }
 /* Schlusssatz: passt am Desktop in eine Zeile, sonst gleichmäßig umbrechen statt ein Wort allein */
 .end p:not(.foot){max-width:52em;text-wrap:balance}
+/* Lehre: Stationen */
+.who .k{padding-top:4px;font:400 16px/1.4 'Oswald',sans-serif}
