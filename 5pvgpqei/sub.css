@@ -98,3 +98,5 @@ a.who:focus-visible,.sub-main a:focus-visible,.sub-main summary:focus-visible{ou
   .ask.duo .in{padding:44px 20px 70px 60px}
   .ask.duo .pic{order:-1;min-height:0;aspect-ratio:1.1}
 }
+/* Schlusssatz: passt am Desktop in eine Zeile, sonst gleichmäßig umbrechen statt ein Wort allein */
+.end p:not(.foot){max-width:52em;text-wrap:balance}
