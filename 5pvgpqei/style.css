@@ -249,3 +249,6 @@ nav.white_bg a{color:#fff}
 @media (prefers-reduced-motion:reduce){.unit .media a.site video.live{transition:none;transform:none!important}}
 @media (max-width:768px){.portfolio .timeline .date span{left:-10px}}
 @media (max-width:480px){.portfolio .timeline .date span{left:-15px}}
+
+.unit .inset.buehne{left:auto;right:-4%;bottom:-13%;width:42%}
+@media (max-width:768px){.unit .inset.buehne{right:0;bottom:-10%;width:46%}}
