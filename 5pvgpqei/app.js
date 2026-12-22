@@ -105,18 +105,21 @@
     sq.style.height = lerp(65, 100, p1) + '%';
     sqImg.style.height = lerp(100, 150, p2) + '%';
     scrollinfo.classList.toggle('hidden', y > 0);
-    // Buchstaben fliegen auseinander (0→.5d) und verschwinden im difference-Blend
+    // Buchstaben fliegen auseinander (0→.5d), verblassen ALLE und werden danach ganz ausgeblendet,
+    // damit kein Rest des Namens (früher „i“ und „w“) stehen bleibt
     const pl = clamp(y / (0.5 * d));
+    const c = Math.round(255 * (1 - pl)), fade = `rgb(${c},${c},${c})`;
     letters.forEach((s, i) => {
       if (s.classList.contains('text')) { s.style.top = (s.dataset.dir === 'up' ? -1.5 : 1.5) * pl + 'em'; return; }
       s.style.top = (i % 2 ? 1.5 : -1.5) * pl + 'em';
-      const c = Math.round(255 * (1 - pl)); s.style.color = `rgb(${c},${c},${c})`;
+      s.style.color = fade; s.style.visibility = pl < 1 ? '' : 'hidden';
     });
-    // Zwei Buchstaben schreiben sich zu Wörtern um (d/2 → d/2+1.25d)
+    // Danach tippen sich an zwei Stellen die Wörter neu ein (d/2 → d/2+1.25d)
     const pt = clamp((y - d / 2) / (1.25 * d));
     textSpans.forEach(t => {
       const n = Math.round(pt * t.to.length);
-      t.el.textContent = n === 0 ? t.from : t.to.slice(0, n);
+      t.el.textContent = pl < 1 ? t.from : t.to.slice(0, n);
+      t.el.style.color = pl < 1 ? fade : '';
       t.el.style.left = lerp(0, parseFloat(t.el.dataset.shift), pt) + 'em';
     });
     // Typewriter schrumpft weg (0→.1d)
