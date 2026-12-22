@@ -230,3 +230,22 @@ nav.white_bg a{color:#fff}
   .welcome .square{width:min(65vh,80vw)}
   .welcome .experience{display:none}
 }
+
+
+/* ---------- Jahresmarke: startet auf ihrer Ruhehöhe statt an der Oberkante, sonst deckt der
+   Startbereich die obere Worthälfte ab. Weiße Fläche hält Linie und Punkt aus dem Wort. ---------- */
+.portfolio .timeline{padding:150px 0 30px;z-index:6}
+.portfolio .timeline .date span{width:max-content;background:#fff;box-shadow:8px 0 #fff,-8px 0 #fff}
+@media (max-width:768px){.portfolio .timeline{padding-top:110px}.portfolio .timeline .date span{background:none;box-shadow:none}}
+@media (max-width:480px){.portfolio .timeline{padding-top:96px}}
+
+/* ---------- Eingebundene Websites: ganzes Fenster ist der Link ---------- */
+.unit .media a.site{position:relative;display:block;overflow:hidden;color:#000;text-decoration:none}
+.unit .media a.site video.live{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.unit .media a.site .go{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fff;color:#000;font:400 14px/1.2 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em;transition:background .2s ease-out,color .2s ease-out}
+.unit .media a.site:focus-visible{outline:2px solid #000;outline-offset:4px}
+.unit .media a.site:focus-visible .go{background:#000;color:#fff}
+@media (hover:hover){.unit .media a.site:hover video.live{transform:scale(1.03)}.unit .media a.site:hover .go{background:#000;color:#fff}}
+@media (prefers-reduced-motion:reduce){.unit .media a.site video.live{transition:none;transform:none!important}}
+@media (max-width:768px){.portfolio .timeline .date span{left:-10px}}
+@media (max-width:480px){.portfolio .timeline .date span{left:-15px}}
