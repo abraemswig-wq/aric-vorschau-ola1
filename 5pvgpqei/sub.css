@@ -110,3 +110,4 @@ a.who:focus-visible,.sub-main a:focus-visible,.sub-main summary:focus-visible{ou
 
 /* Mobil: Name und Menü bleiben auch über hellen Fotos lesbar */
 @media (max-width:900px){.sub-hero .pic::after{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,0));pointer-events:none}}
+.end p.note{font-size:17px;color:#c9c9c9;padding-top:14px}
