@@ -266,3 +266,13 @@ nav.white_bg a{color:#fff}
 .sport li:last-child{border-bottom:1px solid #000}
 .sport strong{font:400 16px/1.5 'Oswald',sans-serif}
 @media (min-width:901px){.portfolio .s5 .row{align-items:flex-start}}
+
+/* Mobil-Feinschliff 2026-12-23: Menüknopf als schwarzer Kreis, damit er über Text lesbar bleibt; größere Menüpunkte */
+.about .txt p+p{padding-top:.7em}
+@media (max-width:768px){
+  .hamburger{mix-blend-mode:normal}
+  nav a{padding:6px 0}
+}
+@media (max-height:480px){nav{font-size:22px}nav a{padding:3px 0}}
+@media (max-height:480px) and (max-width:950px){.hamburger{mix-blend-mode:normal}}
+@media (max-width:950px){.hamburger{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}.hamburger .line{margin:0;flex:none}}

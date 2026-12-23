@@ -107,3 +107,6 @@ a.who:focus-visible,.sub-main a:focus-visible,.sub-main summary:focus-visible{ou
 .ampel li{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:14px 0;border-top:1px solid #fff}
 .ampel li:last-child{border-bottom:1px solid #fff}
 .ampel strong{font:700 20px/1.4 'Oswald',sans-serif}
+
+/* Mobil: Name und Menü bleiben auch über hellen Fotos lesbar */
+@media (max-width:900px){.sub-hero .pic::after{content:"";position:absolute;inset:0 0 auto;height:130px;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,0));pointer-events:none}}
