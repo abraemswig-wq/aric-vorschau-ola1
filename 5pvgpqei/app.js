@@ -24,7 +24,7 @@
 
   /* ---------- Typewriter mit blinkendem Prompt ---------- */
   const type = $('.typeit .type'), prompt = $('.typeit .prompt');
-  const phrases = ['Ich baue Marken', 'Ich führe Teams', 'Ich coache Unternehmer'];
+  const phrases = ['Ich coache Menschen', 'Ich führe Teams', 'Ich coache Unternehmer', 'Ich baue Marken'];
   setInterval(() => prompt.classList.toggle('off'), 500);
   let pi = 0;
   const wait = ms => new Promise(r => setTimeout(r, ms));
